@@ -1,5 +1,7 @@
 # dotfiles
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 My personal macOS and Fedora setup, driven entirely by [mise](https://mise.jdx.dev).
 One `mise bootstrap` run installs apps, clones my repos, deploys dotfiles, applies macOS settings,
 installs every dev tool, and finishes the GitHub, SSH and Claude Code setup.
@@ -115,3 +117,7 @@ The age identity is backed up as a Bitwarden note.
 
 The same bootstrap works on Fedora. The `brew-cask:` and `mas:` entries are skipped, and the `dnf:` and
 `flatpak:` entries apply instead. `setup:tailscale` adds the Tailscale repo and enables `tailscaled`.
+
+## License
+
+[MIT](LICENSE)
